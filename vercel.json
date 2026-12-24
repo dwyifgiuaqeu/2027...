@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!assets/|durgesh-photo\\.(?:jpg|jpeg|png|webp)|ajay-photo\\.(?:jpg|jpeg|png|webp)|new-year-music\\.mp3|favicon\\.svg|favicon\\.png|robots\\.txt).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#030612" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <title>Happy New Year 2027 | Best Wishes from Durgesh Tiwari</title>
+    <meta
+      name="description"
+      content="Happy New Year 2027! Best wishes from Durgesh Tiwari — wishing you happiness, good health, success, and peace."
+    />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Happy New Year 2027 | Best Wishes from Durgesh Tiwari" />
+    <meta
+      property="og:description"
+      content="May this year bring happiness, good health, success, and peace into your life. Wishing you new hopes, new goals, and endless smiles."
+    />
+    <meta property="og:image" content="assets/my-photo.jpeg" />
+
+    <!-- Fonts: Cinzel, Cormorant Garamond, Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <!-- Realistic Cinematic Fireworks Canvas -->
+      <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+
+      <!-- Atmospheric Layers -->
+      <div class="horizon-glow" aria-hidden="true"></div>
+      <div class="sky-vignette" aria-hidden="true"></div>
+
+      <!-- Minimal Skyline Silhouette -->
+      <svg
+        class="skyline"
+        aria-hidden="true"
+        viewBox="0 0 1440 120"
+        preserveAspectRatio="none"
+      >
+        <path
+          d="M0,120 L0,96 L38,96 L38,80 L64,80 L64,98 L108,98 L108,68 L138,68 L138,92 L176,92 L176,84 L212,84 L212,96 L256,96 L256,62 L278,62 L278,52 L292,52 L292,62 L308,62 L308,95 L354,95 L354,78 L398,78 L398,94 L450,94 L450,70 L492,70 L492,88 L540,88 L540,60 L578,60 L578,94 L628,94 L628,76 L672,76 L672,96 L724,96 L724,66 L760,66 L760,82 L808,82 L808,96 L856,96 L856,56 L888,56 L888,78 L930,78 L930,96 L982,96 L982,72 L1026,72 L1026,90 L1076,90 L1076,64 L1116,64 L1116,95 L1168,95 L1168,79 L1212,79 L1212,96 L1264,96 L1264,68 L1304,68 L1304,88 L1356,88 L1356,74 L1400,74 L1400,94 L1440,94 L1440,120 Z"
+          fill="#02030a"
+        />
+      </svg>
+
+      <!-- Centered Greeting Content -->
+      <section class="content" aria-label="New Year 2027 Greeting">
+        <!-- 1. Sender Photo -->
+        <div class="portrait-wrap reveal reveal-1 float-subtle">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="portrait-ring">
+            <div class="portrait-inner">
+              <img
+                id="sender-photo"
+                src="assets/my-photo.jpeg"
+                alt="Durgesh Tiwari"
+                class="portrait-img"
+              />
+              <div id="photo-fallback" class="portrait-fallback" hidden>
+                <span class="fallback-initials">DT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Best wishes from Durgesh Tiwari -->
+        <div class="sender-block reveal reveal-2 text-shadow-clean">
+          <p class="sender-label">Best wishes from</p>
+          <p class="sender-name gold-soft">Durgesh Tiwari</p>
+        </div>
+
+        <!-- Divider -->
+        <div class="gold-hairline reveal reveal-3" aria-hidden="true"></div>
+
+        <!-- 3. Happy New Year -->
+        <h1 class="heading reveal reveal-4 text-shadow-clean">Happy New Year</h1>
+
+        <!-- 4. Year 2027 -->
+        <div class="year gold-metallic reveal reveal-5">2027</div>
+
+        <!-- 5. Recipient Name -->
+        <p class="recipient text-shadow-clean reveal reveal-6">
+          Dear <span id="recipient-name" class="recipient-name gold-soft">Friend</span>
+        </p>
+
+        <!-- 6. Message -->
+        <p class="message text-shadow-clean reveal reveal-7">
+          May this year bring happiness, good health, success, and peace into your life.
+          Wishing you new hopes, new goals, and endless smiles.
+        </p>
+      </section>
+
+      <!-- Subtle Tap Hint -->
+      <p class="tap-hint reveal reveal-late">Tap for fireworks</p>
+
+      <!-- Bottom-Right Controls -->
+      <div class="controls reveal reveal-late">
+        <button
+          id="music-btn"
+          type="button"
+          class="control-btn"
+          aria-label="Toggle background music"
+          title="Play / Mute Music"
+          hidden
+        >
+          <svg id="music-icon-on" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="music-icon-off" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <button
+          id="share-btn"
+          type="button"
+          class="control-btn share-btn"
+          aria-label="Share this greeting"
+        >
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Share</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Optional Background Music (add assets/music.mp3 to enable) -->
+    <audio id="bg-music" src="assets/music.mp3" loop preload="none"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
